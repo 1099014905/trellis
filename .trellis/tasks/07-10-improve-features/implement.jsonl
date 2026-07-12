@@ -1,0 +1,5 @@
+{"file": ".trellis/tasks/07-10-improve-features/prd.md", "reason": "Comment system requirements and acceptance criteria"}
+{"file": ".trellis/tasks/07-10-improve-features/design.md", "reason": "Comment system architecture and design"}
+{"file": ".trellis/tasks/07-10-improve-features/implement.md", "reason": "Step-by-step implementation plan"}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "API error format for comment endpoints"}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "Database naming conventions for new comments table"}

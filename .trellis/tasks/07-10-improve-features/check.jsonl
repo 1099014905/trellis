@@ -1,0 +1,4 @@
+{"file": ".trellis/tasks/07-10-improve-features/prd.md", "reason": "Validate implementation against requirements"}
+{"file": ".trellis/tasks/07-10-improve-features/design.md", "reason": "Validate implementation against design"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Backend quality standards for new service/controller"}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Verify error handling matches expected format"}

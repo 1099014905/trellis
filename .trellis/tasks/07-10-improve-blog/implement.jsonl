@@ -1,0 +1,4 @@
+{"file": ".trellis/tasks/07-10-improve-blog/prd.md", "reason": "Frontend requirements and acceptance criteria"}
+{"file": ".trellis/tasks/07-10-improve-blog/design.md", "reason": "Frontend architecture and component design"}
+{"file": ".trellis/tasks/07-10-improve-blog/implement.md", "reason": "Step-by-step implementation plan"}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "API error format for frontend error handling"}
